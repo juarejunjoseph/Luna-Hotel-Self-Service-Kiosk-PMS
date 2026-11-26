@@ -1,0 +1,6 @@
+{
+  "name": "Luna Hotel Self-Service Kiosk & PMS",
+  "description": "Touchscreen self-check-in/out kiosk, Airbnb iCal sync, walk-in QR Ph/GCash/card/cash payments, manual lockbox code control, admin calendar, and housekeeping mobile portal.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
